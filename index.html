@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ECO DEFENDER | Environmental Operations</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="game">
+  <canvas id="world"></canvas>
+
+  <div class="topbar">
+    <div class="brand">
+      <span class="leaf">✦</span>
+      ECO<span>DEFENDER</span>
+      <small>ENVIRONMENTAL OPERATIONS</small>
+    </div>
+    <div class="mission">
+      <small>ACTIVE OPERATION</small>
+      <strong id="missionName">THE GREEN INITIATIVE</strong>
+    </div>
+    <div class="status">
+      <span class="online"></span> SYSTEM ONLINE
+    </div>
+  </div>
+
+  <div class="hud">
+    <div class="hud-card">
+      <small>MISSION</small>
+      <strong id="level">01 / 02</strong>
+      <div class="progress"><div id="levelProgress"></div></div>
+    </div>
+    <div class="hud-card">
+      <small>SCORE</small>
+      <strong id="score">0000</strong>
+    </div>
+    <div class="hud-card">
+      <small>TIME REMAINING</small>
+      <strong id="timer">∞</strong>
+    </div>
+    <div class="hud-card">
+      <small>ACCURACY</small>
+      <strong id="accuracy">100%</strong>
+    </div>
+  </div>
+
+  <div class="instructions">
+    <div class="instruction-title">
+      <span class="pulse"></span>
+      MISSION OBJECTIVE
+    </div>
+    <h3 id="objective">Restore the city ecosystem</h3>
+    <p id="instruction">
+      Sort every action into the correct environmental category.
+      Drag an action card into its destination.
+    </p>
+    <div class="steps" id="steps">
+      <div class="step active">01 <span>SELECT ACTION</span></div>
+      <div class="step">02 <span>IDENTIFY IMPACT</span></div>
+      <div class="step">03 <span>SORT CORRECTLY</span></div>
+    </div>
+  </div>
+
+  <div class="challenge">
+    <small>REMAINING ACTIONS</small>
+    <strong id="remaining">08</strong>
+    <div class="progress"><div id="actionProgress"></div></div>
+  </div>
+
+  <div class="sorting-area">
+    <div class="bin sustainable" id="greenBin">
+      <div class="bin-icon">♻</div>
+      <div>
+        <strong>SUSTAINABLE</strong>
+        <small>ENVIRONMENTALLY FRIENDLY</small>
+      </div>
+      <span class="key">1</span>
+    </div>
+
+    <div class="bin harmful" id="redBin">
+      <div class="bin-icon">⚠</div>
+      <div>
+        <strong>HARMFUL</strong>
+        <small>ENVIRONMENTAL DAMAGE</small>
+      </div>
+      <span class="key">2</span>
+    </div>
+  </div>
+
+  <div class="card-area">
+    <div class="card-label">ACTION IDENTIFICATION <span>DRAG TO CLASSIFY</span></div>
+    <div id="actionCard" class="action-card">
+      <div class="card-top">
+        <span>FIELD REPORT</span>
+        <span id="cardNumber">01</span>
+      </div>
+      <div class="card-symbol" id="cardIcon">🌳</div>
+      <h2 id="cardTitle">Planting trees</h2>
+      <p id="cardDescription">Select the correct environmental category.</p>
+      <div class="card-footer">
+        <span>ENVIRONMENTAL IMPACT</span>
+        <span class="drag-hint">↔ DRAG / SELECT</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="bottom-bar">
+    <div><span class="online"></span> ECO CITY NETWORK</div>
+    <div>OPERATIONS DIVISION <span>•</span> G0389</div>
+    <button id="soundBtn">♫ SOUND ON</button>
+    <button id="restartBtn">↻ RESTART</button>
+  </div>
+
+  <div id="feedback" class="feedback"></div>
+
+  <div id="overlay" class="overlay">
+    <div class="overlay-panel">
+      <div class="overlay-tag">ECO DEFENDER // CLASSIFIED OPERATION</div>
+      <div class="overlay-icon">🌎</div>
+      <h1 id="overlayTitle">SAVE THE<br><span>PLANET.</span></h1>
+      <p id="overlayText">
+        Your city needs a defender. Identify sustainable and harmful
+        actions and restore environmental balance.
+      </p>
+      <div class="briefing">
+        <div><small>AVAILABLE MISSIONS</small><strong>02</strong></div>
+        <div><small>DIFFICULTY</small><strong id="difficulty">EASY</strong></div>
+        <div><small>GAME MODE</small><strong>2D / 3D VISUAL</strong></div>
+      </div>
+      <button id="startBtn">START OPERATION <span>→</span></button>
+      <small class="controls-note">MOUSE / KEYBOARD CONTROLS • ORIGINAL CINEMATIC AUDIO</small>
+    </div>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
